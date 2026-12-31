@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  /* Remove a paleta padrão do Tailwind: só existem as cores do Design System. */
+  --color-*: initial;
+  --color-background: #07110f;
+  --color-surface: #0e1c19;
+  --color-foreground: #eaf2f0;
+  --color-muted: #9db3ae;
+  --color-signal: #ff7a45;
+  --color-trace: #6fd6c4;
+  --color-control: #57786f;
+  --color-divider: #24403a;
+
+  --text-display: clamp(2.25rem, 1.35rem + 4.2vw, 4.25rem);
+  --text-display--line-height: 1.06;
+  --text-title: clamp(1.625rem, 1.3rem + 1.6vw, 2.375rem);
+  --text-title--line-height: 1.15;
+  --text-heading: clamp(1.25rem, 1.15rem + 0.5vw, 1.5rem);
+  --text-heading--line-height: 1.3;
+  --text-email: clamp(1.125rem, 0.2rem + 4.4vw, 2.75rem);
+  --text-email--line-height: 1.25;
+  --text-body: 1.0625rem;
+  --text-body--line-height: 1.6;
+
+  --container-page: 72.5rem;
+  --grid-template-columns-entry: minmax(0, 5fr) minmax(0, 7fr);
+}
+
+@theme inline {
+  --font-sans: var(--font-archivo), "Segoe UI", Arial, sans-serif;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background font-sans text-body text-foreground;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-weight: 700;
+  }
+
+  h1,
+  h2 {
+    font-stretch: 112%;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-trace);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}

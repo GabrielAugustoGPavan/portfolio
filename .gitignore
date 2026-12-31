@@ -1,0 +1,18 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.env*
+.vercel/
+*.log
+.DS_Store
+
+# Anotações de planejamento
+docs/
+
+# Documentos com dados pessoais não entram no repositório
+*.pdf
+*.doc
+*.docx
+!public/**/*.pdf
