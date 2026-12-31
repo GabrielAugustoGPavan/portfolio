@@ -27,6 +27,15 @@ export const en: Dictionary = {
     contributions: "What I did",
     technologies: "Technologies",
     result: "Result",
+    caseStudy: "Read the case study",
+  },
+  caseStudy: {
+    back: "Back to projects",
+    problem: "The problem",
+    role: "My role",
+    solution: "How the system solves it",
+    results: "Result",
+    technologies: "System technologies",
   },
   experience: {
     nav: "Experience",

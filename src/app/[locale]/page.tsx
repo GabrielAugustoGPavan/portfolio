@@ -8,9 +8,9 @@ import { Projects } from "@/components/sections/projects";
 import { Skills } from "@/components/sections/skills";
 import { Timeline } from "@/components/sections/timeline";
 import { profile } from "@/content/profile";
-import { hasLocale, languageTags } from "@/i18n/config";
+import { hasLocale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
-import { homeAlternates } from "@/lib/site";
+import { pageMetadata } from "@/lib/metadata";
 
 // Refaz a página uma vez por dia para que a marca de hoje na linha do tempo não fique parada.
 export const revalidate = 86400;
@@ -20,23 +20,7 @@ export async function generateMetadata({ params }: PageProps<"/[locale]">): Prom
   if (!hasLocale(locale)) notFound();
   const { meta } = getDictionary(locale);
 
-  return {
-    title: meta.title,
-    description: meta.description,
-    alternates: {
-      canonical: `/${locale}`,
-      languages: homeAlternates,
-    },
-    openGraph: {
-      type: "website",
-      siteName: profile.name,
-      title: meta.title,
-      description: meta.description,
-      url: `/${locale}`,
-      locale: languageTags[locale].replace("-", "_"),
-    },
-    twitter: { card: "summary_large_image" },
-  };
+  return pageMetadata({ locale, ...meta });
 }
 
 export default async function HomePage({ params }: PageProps<"/[locale]">) {

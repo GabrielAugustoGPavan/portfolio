@@ -26,7 +26,12 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
   const dictionary = getDictionary(locale);
 
   return (
-    <html lang={languageTags[locale]} className={archivo.variable}>
+    // Com o atributo, o Next abre cada página no topo; a rolagem suave fica só para as âncoras.
+    <html
+      lang={languageTags[locale]}
+      data-scroll-behavior="smooth"
+      className={archivo.variable}
+    >
       <body>
         <SkipLink>{dictionary.layout.skipToContent}</SkipLink>
         <SiteHeader locale={locale} dictionary={dictionary} />

@@ -20,7 +20,8 @@ O plano completo está em `docs/PLANEJAMENTO.md`, que fica fora do repositório 
 - Preserve o grau de participação: ele *participou* da criação do sistema de agendamento, e o banco de dados da clínica foi feito em trio, com ele responsável por esquematizar as tabelas.
 - O site se dirige a qualquer empresa. Não cite empresas específicas.
 - Contatos públicos: `gabrielvagaspavan@gmail.com`, https://www.linkedin.com/in/gabrielpavann/ e https://github.com/GabrielAugustoGPavan.
-- Telas do sistema da escola só entram com dados de demonstração.
+- Telas do sistema da escola só entram com dados de demonstração e sem o nome da escola.
+- Um projeto só ganha estudo de caso (`src/content/case-studies.ts`) quando houver material real. Diga com quem e com quais ferramentas o trabalho foi feito.
 - Não atribua nível ou porcentagem às competências. O currículo diz "Python básico" e inglês B1.
 - Não publique nem versione telefone, idade, estado civil, nome da escola ou dados de professores e alunos.
 - Não use logotipos de empresas sem autorização.

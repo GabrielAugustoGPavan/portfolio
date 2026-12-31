@@ -1,3 +1,5 @@
+import { TextLink } from "@/components/ui/text-link";
+import { caseStudyPath, findCaseStudy } from "@/content/case-studies";
 import { projects } from "@/content/projects";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries/pt";
@@ -17,6 +19,7 @@ export function Projects({ locale, text }: ProjectsProps) {
           { label: text.technologies, value: project.technologies?.join(", ") },
           { label: text.result, value: project.result?.[locale] },
         ].filter((fact) => fact.value);
+        const study = findCaseStudy(project.slug);
 
         return (
           <Entry
@@ -38,6 +41,14 @@ export function Projects({ locale, text }: ProjectsProps) {
                   </div>
                 ))}
               </dl>
+            )}
+            {study && (
+              <TextLink
+                href={`/${locale}${caseStudyPath(study)}`}
+                className="inline-flex min-h-11 items-center font-semibold"
+              >
+                {text.caseStudy}
+              </TextLink>
             )}
           </Entry>
         );

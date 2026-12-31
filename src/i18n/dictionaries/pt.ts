@@ -25,6 +25,15 @@ export const pt = {
     contributions: "O que eu fiz",
     technologies: "Tecnologias",
     result: "Resultado",
+    caseStudy: "Ver o estudo de caso",
+  },
+  caseStudy: {
+    back: "Voltar aos projetos",
+    problem: "O problema",
+    role: "Minha participação",
+    solution: "Como o sistema resolve",
+    results: "Resultado",
+    technologies: "Tecnologias do sistema",
   },
   experience: {
     nav: "Experiência",
